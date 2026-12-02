@@ -28,7 +28,16 @@
       button.disabled = true;
       status.textContent = 'Запрашиваю разрешения VK…';
       try {
+        if (!window.vkBridge || typeof vkBridge.send !== 'function') {
+          throw new Error('VK Bridge не загружен. Откройте страницу как адрес мини-приложения внутри VK.');
+        }
         await vkBridge.send('VKWebAppInit');
+        const launchParams = await vkBridge.send('VKWebAppGetLaunchParams');
+        const state = new URLSearchParams(location.search).get('state') || '';
+        if (!state) throw new Error('В ссылке запуска отсутствует одноразовый ключ авторизации. Запустите prepareAuthorization заново.');
+        if (String(launchParams.vk_app_id) !== String(APP_ID) || !launchParams.sign) {
+          throw new Error('VK не передал проверяемые параметры запуска приложения.');
+        }
         const grant = await vkBridge.send('VKWebAppGetAuthToken', {
           app_id: APP_ID,
           scope: SCOPES,
@@ -37,9 +46,6 @@
           throw new Error('VK не выдал все необходимые разрешения photos и wall.');
         }
         status.textContent = 'Разрешения получены. Передаю токен Apps Script…';
-        const launchParams = Object.fromEntries(new URLSearchParams(location.search).entries());
-        const state = new URLSearchParams(location.search).get('state') || '';
-        if (!state) throw new Error('В ссылке отсутствует одноразовый ключ авторизации.');
         const response = await fetch(AUTOPOST_APPS_SCRIPT_URL, {
           method: 'POST',
           headers: { 'Content-Type': 'text/plain;charset=utf-8' },
