@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+ xmlns:content="http://purl.org/rss/1.0/modules/content/"
+ xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Тест RSS для сообщества «Работает или нет?»</title>
+    <link>https://vk.ru/rabotaet_ili_net</link>
+    <description>Одна тестовая запись с текстом и фотографией.</description>
+    <language>ru</language>
+    <item>
+      <title>🔧 Третья рука за несколько сотен рублей?</title>
+      <guid isPermaLink="false">vk-shops-rss-test-magnetic-bracelet-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[Тест RSS: одна публикация с изображением магнитного браслета и полным текстом.]]></description>
+      <enclosure url="https://homatiktok2-collab.github.io/vk-shops-autopost-auth/rss-test-magnetic-bracelet.jpg" length="81845" type="image/jpeg" />
+      <media:content url="https://homatiktok2-collab.github.io/vk-shops-autopost-auth/rss-test-magnetic-bracelet.jpg" type="image/jpeg" medium="image" />
+      <content:encoded><![CDATA[
+        <article>
+          <figure><img src="https://homatiktok2-collab.github.io/vk-shops-autopost-auth/rss-test-magnetic-bracelet.jpg" alt="Магнитный браслет для крепежа" /></figure>
+          <p>🔧 Третья рука за несколько сотен рублей?</p>
+          <p>Представьте: стоите на стремянке, в одной руке шуруповёрт, а саморезы постоянно падают на пол.</p>
+          <p>Магнитный браслет обещает решить эту проблему. Все саморезы и биты прямо на запястье.</p>
+          <p>Но действительно ли это удобно или очередная игрушка из интернета?</p>
+          <p>👍 — полезная вещь, купил бы.<br />
+          👎 — бесполезная трата денег.<br />
+          🔥 — хочу увидеть реальный тест.</p>
+          <p>Работает или нет? Решаем вместе!</p>
+        </article>
+      ]]></content:encoded>
+    </item>
+  </channel>
+</rss>
