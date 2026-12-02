@@ -14,14 +14,13 @@
 </head>
 <body>
   <h1>Подключение VK Shops Autopost</h1>
-  <p>Откройте эту страницу внутри мини-приложения VK и подтвердите доступ к фотографиям и публикациям. Перед этим запустите prepareAuthorization в Apps Script и вставьте полученный одноразовый ключ ниже.</p>
-  <label for="state">Одноразовый ключ</label>
-  <input id="state" autocomplete="off" style="display:block;width:100%;box-sizing:border-box;margin:.5rem 0 1rem;padding:.7rem">
+  <p>Откройте приложение через ссылку авторизации, подготовленную в Apps Script, затем нажмите «Подключить VK» и подтвердите права photos и wall.</p>
   <button id="authorize">Подключить VK</button>
   <p id="status" role="status" aria-live="polite"></p>
   <script>
     const APP_ID = 54937783;
     const SCOPES = 'photos,wall';
+    const AUTOPOST_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxyZsI9Let0HPWBGoUJCB4vtnO7PG46lJJgRLbMKrhGfs_xj_Q1RNom5Ia_MLobTd2Z/exec';
     const button = document.querySelector('#authorize');
     const status = document.querySelector('#status');
 
@@ -37,15 +36,19 @@
         if (!grant.access_token || !grant.scope?.split(',').includes('photos') || !grant.scope?.split(',').includes('wall')) {
           throw new Error('VK не выдал все необходимые разрешения photos и wall.');
         }
-        status.textContent = 'Разрешения получены. Передаю токен защищённому Apps Script…';
-        const response = await fetch(window.AUTOPOST_APPS_SCRIPT_URL, {
+        status.textContent = 'Разрешения получены. Передаю токен Apps Script…';
+        const launchParams = Object.fromEntries(new URLSearchParams(location.search).entries());
+        const state = new URLSearchParams(location.search).get('state') || '';
+        if (!state) throw new Error('В ссылке отсутствует одноразовый ключ авторизации.');
+        const response = await fetch(AUTOPOST_APPS_SCRIPT_URL, {
           method: 'POST',
           headers: { 'Content-Type': 'text/plain;charset=utf-8' },
           body: JSON.stringify({
             action: 'storeToken',
             token: grant.access_token,
             scope: grant.scope,
-            state: document.querySelector('#state').value.trim(),
+            launchParams,
+            state,
           }),
         });
         if (!response.ok) throw new Error(`Apps Script вернул HTTP ${response.status}.`);
