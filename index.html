@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VK Shops Autopost — авторизация</title>
+  <script src="https://unpkg.com/@vkontakte/vk-bridge/dist/browser.min.js"></script>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 38rem; margin: 3rem auto; padding: 0 1rem; color: #17212b; }
+    button { border: 0; border-radius: .7rem; padding: .8rem 1.1rem; background: #0077ff; color: white; font: inherit; cursor: pointer; }
+    button:disabled { opacity: .6; cursor: wait; }
+    #status { white-space: pre-wrap; margin-top: 1.25rem; }
+  </style>
+</head>
+<body>
+  <h1>Подключение VK Shops Autopost</h1>
+  <p>Откройте эту страницу внутри мини-приложения VK и подтвердите доступ к фотографиям и публикациям. Перед этим запустите prepareAuthorization в Apps Script и вставьте полученный одноразовый ключ ниже.</p>
+  <label for="state">Одноразовый ключ</label>
+  <input id="state" autocomplete="off" style="display:block;width:100%;box-sizing:border-box;margin:.5rem 0 1rem;padding:.7rem">
+  <button id="authorize">Подключить VK</button>
+  <p id="status" role="status" aria-live="polite"></p>
+  <script>
+    const APP_ID = 54937783;
+    const SCOPES = 'photos,wall';
+    const button = document.querySelector('#authorize');
+    const status = document.querySelector('#status');
+
+    button.addEventListener('click', async () => {
+      button.disabled = true;
+      status.textContent = 'Запрашиваю разрешения VK…';
+      try {
+        await vkBridge.send('VKWebAppInit');
+        const grant = await vkBridge.send('VKWebAppGetAuthToken', {
+          app_id: APP_ID,
+          scope: SCOPES,
+        });
+        if (!grant.access_token || !grant.scope?.split(',').includes('photos') || !grant.scope?.split(',').includes('wall')) {
+          throw new Error('VK не выдал все необходимые разрешения photos и wall.');
+        }
+        status.textContent = 'Разрешения получены. Передаю токен защищённому Apps Script…';
+        const response = await fetch(window.AUTOPOST_APPS_SCRIPT_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            action: 'storeToken',
+            token: grant.access_token,
+            scope: grant.scope,
+            state: document.querySelector('#state').value.trim(),
+          }),
+        });
+        if (!response.ok) throw new Error(`Apps Script вернул HTTP ${response.status}.`);
+        const result = await response.json();
+        if (!result.ok) throw new Error(result.error || 'Apps Script не подтвердил сохранение токена.');
+        status.textContent = 'Подключение выполнено. Токен сохранён на стороне Apps Script и не отображается на странице.';
+      } catch (error) {
+        status.textContent = `Не удалось подключить VK: ${error.message || String(error)}`;
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
+
