@@ -8,6 +8,14 @@
     <description>Две тестовые записи с текстом и фотографией.</description>
     <language>ru</language>
     <item>
+      <title>Контроль изображения RSS — RSS-IMG-OG-20261203 — Open Graph</title>
+      <link>https://homatiktok2-collab.github.io/vk-shops-autopost-auth/rss-og-image-test.html</link>
+      <guid isPermaLink="false">vk-shops-rss-image-og-20261203</guid>
+      <pubDate>Wed, 02 Dec 2026 21:24:57 GMT</pubDate>
+      <description><![CDATA[RSS-IMG-OG-20261203. Фото задано через Open Graph страницы по ссылке.]]></description>
+      <content:encoded><![CDATA[<p>RSS-IMG-OG-20261203. Фото задано через Open Graph страницы по ссылке.</p>]]></content:encoded>
+    </item>
+    <item>
       <title>Контроль изображения RSS — RSS-IMG-ENC-20261203-B3F1 — вариант ENC</title>
       <guid isPermaLink="false">vk-shops-rss-image-enc-20261203-B3F1</guid>
       <pubDate>Wed, 02 Dec 2026 21:05:00 GMT</pubDate>
