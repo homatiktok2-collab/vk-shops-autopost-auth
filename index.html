@@ -123,7 +123,8 @@
         }
         const result = await response.json();
         if (!result.ok) {
-          status.textContent = 'Apps Script отклонил запрос. Проверьте выполнение doPost в Apps Script и создайте новый ключ авторизации.';
+          const details = [result.stage, result.error, result.vkErrorCode ? `VK error ${result.vkErrorCode}` : ''].filter(Boolean).join(' — ');
+          status.textContent = details ? `Apps Script отклонил запрос на этапе ${details}` : 'Apps Script отклонил запрос и не вернул диагностические данные. Проверьте журнал выполнения doPost.';
           return;
         }
         initialized = false;
