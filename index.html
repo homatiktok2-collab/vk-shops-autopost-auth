@@ -82,8 +82,8 @@
 
     button.addEventListener('click', async () => {
       if (!initialized) return;
-      const state = new URLSearchParams(location.search).get('state')
-        || new URLSearchParams(location.hash.slice(1)).get('state') || '';
+      const state = new URLSearchParams(location.hash.slice(1)).get('state')
+        || new URLSearchParams(location.search).get('state') || '';
       if (!state) {
         status.textContent = 'Приложение запущено, но одноразовый state не передан. Запустите prepareAuthorization и откройте новую ссылку. Если ошибка повторится, сообщите «state не передан».';
         return;
