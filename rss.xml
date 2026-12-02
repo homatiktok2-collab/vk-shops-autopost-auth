@@ -8,6 +8,17 @@
     <description>Две тестовые записи с текстом и фотографией.</description>
     <language>ru</language>
     <item>
+      <title>Контроль изображения RSS — RSS-IMG-ARTICLE-20261203 — HTML-содержимое</title>
+      <guid isPermaLink="false">vk-shops-rss-image-article-20261203</guid>
+      <pubDate>Wed, 02 Dec 2026 21:39:54 GMT</pubDate>
+      <description><![CDATA[RSS-IMG-ARTICLE-20261203. Тест публикации из HTML-содержимого статьи.]]></description>
+      <content:encoded><![CDATA[<article>
+  <h1>RSS-IMG-ARTICLE-20261203</h1>
+  <p>Проверка импорта статьи ВКонтакте. Фотография находится внутри HTML-содержимого записи.</p>
+  <figure><img src="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" alt="Магнитный браслет для крепежа" /></figure>
+</article>]]></content:encoded>
+    </item>
+    <item>
       <title>Контроль изображения RSS — RSS-IMG-OG-20261203 — Open Graph</title>
       <link>https://homatiktok2-collab.github.io/vk-shops-autopost-auth/rss-og-image-test.html</link>
       <guid isPermaLink="false">vk-shops-rss-image-og-20261203</guid>
