@@ -8,6 +8,36 @@
     <description>Две тестовые записи с текстом и фотографией.</description>
     <language>ru</language>
     <item>
+      <title>Контроль изображения RSS — RSS-IMG-ENC-20261203-B3F1 — вариант ENC</title>
+      <guid isPermaLink="false">vk-shops-rss-image-enc-20261203-B3F1</guid>
+      <pubDate>Wed, 02 Dec 2026 21:05:00 GMT</pubDate>
+      <description><![CDATA[<p>Контроль изображения RSS — RSS-IMG-ENC-20261203-B3F1 — вариант ENC</p>]]></description>
+      <content:encoded><![CDATA[<p>Контроль изображения RSS — RSS-IMG-ENC-20261203-B3F1 — вариант ENC</p>]]></content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" length="81845" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Контроль изображения RSS — RSS-IMG-MRSS-20261203-C8D2 — вариант MRSS</title>
+      <guid isPermaLink="false">vk-shops-rss-image-mrss-20261203-C8D2</guid>
+      <pubDate>Wed, 02 Dec 2026 21:05:01 GMT</pubDate>
+      <description><![CDATA[<p>Контроль изображения RSS — RSS-IMG-MRSS-20261203-C8D2 — вариант MRSS</p>]]></description>
+      <content:encoded><![CDATA[<p>Контроль изображения RSS — RSS-IMG-MRSS-20261203-C8D2 — вариант MRSS</p>]]></content:encoded>
+      <media:content url="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Контроль изображения RSS — RSS-IMG-DESC-20261203-D5A4 — вариант DESC</title>
+      <guid isPermaLink="false">vk-shops-rss-image-desc-20261203-D5A4</guid>
+      <pubDate>Wed, 02 Dec 2026 21:05:02 GMT</pubDate>
+      <description><![CDATA[<p>Контроль изображения RSS — RSS-IMG-DESC-20261203-D5A4 — вариант DESC</p><img src="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" alt="Магнитный браслет для крепежа" />]]></description>
+      <content:encoded><![CDATA[<p>Контроль изображения RSS — RSS-IMG-DESC-20261203-D5A4 — вариант DESC</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Контроль изображения RSS — RSS-IMG-CONTENT-20261203-E9B7 — вариант CONTENT</title>
+      <guid isPermaLink="false">vk-shops-rss-image-content-20261203-E9B7</guid>
+      <pubDate>Wed, 02 Dec 2026 21:05:03 GMT</pubDate>
+      <description><![CDATA[<p>Контроль изображения RSS — RSS-IMG-CONTENT-20261203-E9B7 — вариант CONTENT</p>]]></description>
+      <content:encoded><![CDATA[<p>Контроль изображения RSS — RSS-IMG-CONTENT-20261203-E9B7 — вариант CONTENT</p><img src="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" alt="Магнитный браслет для крепежа" />]]></content:encoded>
+    </item>
+    <item>
       <title>Контроль RSS — RSS-CONTROL-20261203-A7K9</title>
       <guid isPermaLink="false">vk-shops-rss-control-20261203-A7K9</guid>
       <pubDate>Wed, 02 Dec 2026 20:04:42 GMT</pubDate>
