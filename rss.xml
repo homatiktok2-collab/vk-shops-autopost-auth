@@ -11,22 +11,30 @@
       <title>🔧 Третья рука за несколько сотен рублей?</title>
       <guid isPermaLink="false">vk-shops-rss-test-magnetic-bracelet-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[Тест RSS: одна публикация с изображением магнитного браслета и полным текстом.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/main/rss-test-magnetic-bracelet.jpg" length="81845" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/main/rss-test-magnetic-bracelet.jpg" type="image/jpeg" medium="image" />
-      <content:encoded><![CDATA[
-        <article>
-          <figure><img src="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/main/rss-test-magnetic-bracelet.jpg" alt="Магнитный браслет для крепежа" /></figure>
-          <p>🔧 Третья рука за несколько сотен рублей?</p>
-          <p>Представьте: стоите на стремянке, в одной руке шуруповёрт, а саморезы постоянно падают на пол.</p>
-          <p>Магнитный браслет обещает решить эту проблему. Все саморезы и биты прямо на запястье.</p>
-          <p>Но действительно ли это удобно или очередная игрушка из интернета?</p>
-          <p>👍 — полезная вещь, купил бы.<br />
-          👎 — бесполезная трата денег.<br />
-          🔥 — хочу увидеть реальный тест.</p>
-          <p>Работает или нет? Решаем вместе!</p>
-        </article>
-      ]]></content:encoded>
+      <description><![CDATA[<article>
+  <figure><img src="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" alt="Магнитный браслет для крепежа" /></figure>
+  <p>🔧 Третья рука за несколько сотен рублей?</p>
+  <p>Представьте: стоите на стремянке, в одной руке шуруповёрт, а саморезы постоянно падают на пол.</p>
+  <p>Магнитный браслет обещает решить эту проблему. Все саморезы и биты прямо на запястье.</p>
+  <p>Но действительно ли это удобно или очередная игрушка из интернета?</p>
+  <p>👍 — полезная вещь, купил бы.<br />
+  👎 — бесполезная трата денег.<br />
+  🔥 — хочу увидеть реальный тест.</p>
+  <p>Работает или нет? Решаем вместе!</p>
+</article>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" length="81845" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" type="image/jpeg" medium="image" />
+      <content:encoded><![CDATA[<article>
+  <figure><img src="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" alt="Магнитный браслет для крепежа" /></figure>
+  <p>🔧 Третья рука за несколько сотен рублей?</p>
+  <p>Представьте: стоите на стремянке, в одной руке шуруповёрт, а саморезы постоянно падают на пол.</p>
+  <p>Магнитный браслет обещает решить эту проблему. Все саморезы и биты прямо на запястье.</p>
+  <p>Но действительно ли это удобно или очередная игрушка из интернета?</p>
+  <p>👍 — полезная вещь, купил бы.<br />
+  👎 — бесполезная трата денег.<br />
+  🔥 — хочу увидеть реальный тест.</p>
+  <p>Работает или нет? Решаем вместе!</p>
+</article>]]></content:encoded>
     </item>
   </channel>
 </rss>
