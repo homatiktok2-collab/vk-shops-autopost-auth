@@ -8,6 +8,15 @@
     <description>Две тестовые записи с текстом и фотографией.</description>
     <language>ru</language>
     <item>
+      <title>Контроль RSS — RSS-CONTROL-20261203-A7K9</title>
+      <guid isPermaLink="false">vk-shops-rss-control-20261203-A7K9</guid>
+      <pubDate>Wed, 02 Dec 2026 20:04:42 GMT</pubDate>
+      <description><![CDATA[<article><p>Контроль RSS — RSS-CONTROL-20261203-A7K9</p><p>Эта запись добавлена только в RSS-ленту. Проверка автоматического импорта текста и фотографии.</p><figure><img src="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" alt="Магнитный браслет для крепежа" /></figure></article>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" length="81845" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" type="image/jpeg" medium="image" />
+      <content:encoded><![CDATA[<article><p>Контроль RSS — RSS-CONTROL-20261203-A7K9</p><p>Эта запись добавлена только в RSS-ленту. Проверка автоматического импорта текста и фотографии.</p><figure><img src="https://raw.githubusercontent.com/homatiktok2-collab/vk-shops-autopost-auth/a1642ece9c3bf04779f5a03fc5191ea558c5ee40/rss-test-magnetic-bracelet.jpg" alt="Магнитный браслет для крепежа" /></figure></article>]]></content:encoded>
+    </item>
+    <item>
       <title>🔧 Третья рука за несколько сотен рублей?</title>
       <guid isPermaLink="false">vk-shops-rss-test-magnetic-bracelet-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 18:34:00 +0000</pubDate>
